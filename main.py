@@ -9,6 +9,7 @@ that makes it taste like fine dining.
 import os
 
 LINE = "Cacio e pepe: pasta, pecorino, black pepper — toss off the heat, the cheese melts into silk."
+assert len(LINE) <= 160
 
 
 def main():
